@@ -4,6 +4,16 @@
 
 ![الشاشة الرئيسية](docs/screenshots/02-main.png)
 
+## لقطات من النظام
+
+| المراقبة المباشرة | إدارة المعامل |
+|---|---|
+| ![المراقبة المباشرة](docs/screenshots/04-monitor.png) | ![إدارة المعامل](docs/screenshots/07-labadmin.png) |
+
+| الصيانة والتحديثات | الامتحانات |
+|---|---|
+| ![الصيانة والتحديثات](docs/screenshots/06-maintenance.png) | ![الامتحانات](docs/screenshots/05-exams.png) |
+
 ---
 
 ## المميزات الرئيسية
